@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-12-09T12:42:59.344Z",
+  "note": "Final file fingerprints. V1/V2 prompt and agent snapshots are preserved; course corpus/papers/skill are shared. Frozen references are recorded before the first model call.",
+  "files": {
+    "evaluation/test-set-frozen.json": "a33196370094a50f698ab3d8b6a8839524f9807f31b572ff5165b7e72e3abdac",
+    "tests.js": "4e35d5956b7f573a1bc3bf1575602ec807a42ee469a56199f0eeee6fcc57f714",
+    "data/corpus.js": "88e5249b1e687be762807e815ae01da2a55a54cbb82225383f846669000b1814",
+    "data/knowledge.js": "90d27b14dc106319163d92417bc5a003e547de1c11d73fe1409469e3067fd813",
+    "data/papers.js": "1edd469492f5f73b94000491b61e4622568a152d9ab352d25db0d6bc4870fcce",
+    "data/skill.js": "bc9d6e06eb061a63661b421e13c2d66080887a5533d32d45eea7a81055a2c66a",
+    "skills/working-memory.md": "5e308d0c049a2fcf2d61f0943ac5a20a6e659b3e55459f6c885cb3236c2ad069",
+    "agent.js": "1bea0edfeeca58a00fc4122d3914a6228092f1dc28b59d0913df45e582508054",
+    "versions/prompts.js": "3fae7ad3f569571e00dafd818372e20d10353854e45fa6fcc75d5666541cb97a",
+    "versions/agent-v1.js": "27752d432bc84825f34c646f0f0f26fd735dbde169356fb463315ff5d5ed46a2",
+    "versions/agent-v2.js": "9c7996172aa557c974e41947e1c5a6d5a7ef55f0097a3b463a59710cbbb75d3e",
+    "versions/prompts-v1.js": "eb15bb21513f77bc32fcd41ef9ee378818e9ddb1e65c985ee4140367d8889674",
+    "versions/prompts-v2.js": "3fae7ad3f569571e00dafd818372e20d10353854e45fa6fcc75d5666541cb97a",
+    "versions/skill-v1.js": "bc9d6e06eb061a63661b421e13c2d66080887a5533d32d45eea7a81055a2c66a",
+    "config.js": "0bb6e35ec3b5e3a9eebd2df8f23f4de686735edffc12e8e3293ddb6d040319d0"
+  }
+}

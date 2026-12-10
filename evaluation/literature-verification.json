@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-12-09T15:24:47.213Z",
+  "kind": "synthetic browser verification; not real research content or human grading",
+  "results": [
+    {
+      "name": "intent: explicit requests, bibliographic clues, Chinese aliases, opt-out, ordinary questions",
+      "pass": true
+    },
+    {
+      "name": "ordinary course question makes zero literature requests",
+      "pass": true
+    },
+    {
+      "name": "missing clues asks clarification instead of unscoped search",
+      "pass": true
+    },
+    {
+      "name": "two providers deduplicate; accessible body excerpts and locators reach model; compact history",
+      "pass": true
+    },
+    {
+      "name": "paper follow-up reuses actual in-memory evidence with original timestamp; no repeated search",
+      "pass": true
+    },
+    {
+      "name": "homepage integration renders separate original-paper and course-page links (synthetic fixture screenshot)",
+      "pass": true
+    },
+    {
+      "name": "unavailable full-text provider degrades honestly to actual abstract",
+      "pass": true
+    },
+    {
+      "name": "specific but wrong title remains unconfirmed candidate, not an established paper",
+      "pass": true
+    },
+    {
+      "name": "provider failures disclosed, still allows bounded course answer",
+      "pass": true
+    },
+    {
+      "name": "remote metadata is inert text; unsafe external link is not rendered",
+      "pass": true
+    },
+    {
+      "name": "opt-out and frozen V1/V2 evaluation paths never invoke search",
+      "pass": true
+    },
+    {
+      "name": "canceling retrieval aborts both providers without sending model request",
+      "pass": true
+    },
+    {
+      "name": "literature panel and privacy controls fit 390/320px layouts",
+      "pass": true
+    },
+    {
+      "name": "mismatched full-text DOI rejected",
+      "pass": true
+    },
+    {
+      "name": "context budget never silently overstates sources not sent to model",
+      "pass": true
+    },
+    {
+      "name": "no uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

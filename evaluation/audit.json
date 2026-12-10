@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-09T15:26:26.505Z",
+  "pass": true,
+  "javascript_files": 30,
+  "local_references": 222,
+  "pdf_documents": 4,
+  "page_images": 462,
+  "knowledge_cards": 37,
+  "weeks": 10,
+  "frozen_tests": 15,
+  "reproduced_system_hashes": 30,
+  "bytes": 109923269
+}

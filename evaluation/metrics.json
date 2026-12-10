@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09T12:42:59.334Z",
+  "note": "Mechanical observations only; no human correctness labels. Character count uses JavaScript string.length; client latency includes network.",
+  "versions": {
+    "v1": {
+      "successful_answers": 15,
+      "mean_answer_chars": 995.1333333333333,
+      "median_client_ms": 5975,
+      "answers_with_allowed_citations": 14,
+      "invalid_citation_tokens": [],
+      "human_labels": 0
+    },
+    "v2": {
+      "successful_answers": 15,
+      "mean_answer_chars": 725.3333333333334,
+      "median_client_ms": 4768,
+      "answers_with_allowed_citations": 14,
+      "invalid_citation_tokens": [],
+      "human_labels": 0
+    }
+  }
+}

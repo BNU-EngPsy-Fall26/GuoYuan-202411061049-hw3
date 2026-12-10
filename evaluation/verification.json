@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-09T15:25:13.752Z",
+  "results": [
+    {
+      "name": "file:// index.html",
+      "pass": true
+    },
+    {
+      "name": "file:// cards.html",
+      "pass": true
+    },
+    {
+      "name": "file:// lab.html",
+      "pass": true
+    },
+    {
+      "name": "file:// reading.html",
+      "pass": true
+    },
+    {
+      "name": "file:// sdt.html",
+      "pass": true
+    },
+    {
+      "name": "file:// source.html",
+      "pass": true
+    },
+    {
+      "name": "file:// eval.html",
+      "pass": true
+    },
+    {
+      "name": "all ten weekly cards and exact sources",
+      "pass": true
+    },
+    {
+      "name": "source page image, next and boundary",
+      "pass": true
+    },
+    {
+      "name": "four reading chapters and verified paper records",
+      "pass": true
+    },
+    {
+      "name": "SEEV, resource, TLX and timed recall tools",
+      "pass": true
+    },
+    {
+      "name": "criterion changes hit and false alarm in same direction",
+      "pass": true
+    },
+    {
+      "name": "safe model rendering, table and citation allowlist",
+      "pass": true
+    },
+    {
+      "name": "real transport payload uses follow-up context and selected level",
+      "pass": true
+    },
+    {
+      "name": "network error visible and retry retains question",
+      "pass": true
+    },
+    {
+      "name": "clear conversation and default no transcript persistence",
+      "pass": true
+    },
+    {
+      "name": "clearing an in-flight request cannot corrupt the new conversation",
+      "pass": true
+    },
+    {
+      "name": "stop waiting exposes retry and clear remains usable",
+      "pass": true
+    },
+    {
+      "name": "evaluation displays ungraded status honestly",
+      "pass": true
+    },
+    {
+      "name": "explicit teacher label sync payload (mock endpoint only; no actual labels uploaded)",
+      "pass": true
+    },
+    {
+      "name": "grading metrics and JSON import preserve existing human judgments (synthetic verification only)",
+      "pass": true
+    },
+    {
+      "name": "responsive widths 1000",
+      "pass": true
+    },
+    {
+      "name": "responsive widths 390",
+      "pass": true
+    },
+    {
+      "name": "responsive widths 320",
+      "pass": true
+    },
+    {
+      "name": "no uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

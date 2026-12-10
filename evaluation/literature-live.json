@@ -1,0 +1,162 @@
+{
+  "checked_at": "2026-12-09T15:00:58.843Z",
+  "kind": "real public literature search and real course proxy call; no manual grading",
+  "query": "我想找 Cowan 2010 的 The Magical Mystery Four 原文献，讲讲工作记忆容量的核心观点，并明确你实际读到了摘要还是正文。",
+  "client_ms": 26170,
+  "network": [
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=Cowan+magical+mystery+four+working+memory+capacity+2010&rows=5&filter=from-pub-date%3A2010%2Cuntil-pub-date%3A2010",
+      "status": 200
+    },
+    {
+      "url": "https://attention-lab-production.up.railway.app/api/hw3/chat",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "result": {
+    "latency_ms": 4725,
+    "log_id": 1461,
+    "model": "deepseek-chat",
+    "ok": true,
+    "quota": {
+      "calls_left": 164,
+      "daily_calls": 200,
+      "daily_tokens": 600000,
+      "tokens_left": 470140
+    },
+    "reply": "先给结论：这次实时检索只读到 Cowan (2010) 的**题录和摘要**，没有读到正文；下面讲的“核心观点”只限摘要能支持的范围，正文里的实验细节、统计量我不补写。\n\n**检索与阅读范围**\n- 匹配到的是 Cowan, N. (2010), *The Magical Mystery Four*, *Current Directions in Psychological Science*, DOI 10.1177/0963721409359277，题录与线索相符 [WEB:L1]。\n- 阅读范围：`scope=abstract`，即只读到摘要，未通读正文 [WEB:L1]。\n- 另两条结果是候选或无关题录（一条 PsycEXTRA 数据集、一条电报史章节），不能当作这篇文献 [WEB:L2][WEB:L3]。\n- 检索中 Europe PMC 请求超时，所以这次没有拿到开放正文摘录。\n\n**摘要支持的核心观点**\n1. **任务表现 ≠ 储存容量。** 摘要说，能复述多少信息取决于任务要求，但可以与一个更恒定的底层机制区分开 [WEB:L1]。\n2. **这个底层机制是“中央记忆存储”，年轻成人约 3–5 个有意义项目** [WEB:L1]。注意单位是“有意义项目”，不是比特、字符或菜单项。\n3. 摘要还点明会讨论：这个限制为何重要、怎样观察到、个体间如何不同、为什么可能存在 [WEB:L1]。但这些内容的具体论证在正文里，我这次没读到。\n\n**和课件的对照**\n课件把同一估计放在“堵住组块、堵住复述”的条件下讲：4±1，即 3–5 个组块，且强调 4 不是“人变笨了”，而是拿掉复述和组块两根拐杖后的剩余容量 [W9:p13]。课件还说明 7 与 4 不矛盾，是测量条件不同：允许组块复述时约 7 个项目，堵住策略时 3–5 个组块 [W9:p15]。这与摘要的“任务要求 vs 更恒定机制”的区分方向一致，但课件是教学转述，不能替代原文正文。\n\n**限制**\n- 这是综述性文章，不是单个新实验；摘要也不支持把它读成“所有人精确等于 4”或“界面最多放 4 项”。\n- 个体差异、年龄、材料意义性都会影响测量，摘要只提到“会讨论个体差异”，没有给具体数字。\n\n如果你要更细的机制或原始实验，需要拿到正文；你也可以把手上 PDF 的相关段落发我，我按“操作—结果—支持什么”帮你拆。\n\n**课件依据**：[W9:p13]（4±1 与堵住组块/复述的条件）、[W9:p15]（7 与 4 是测量条件不同）。\n**论文依据**：[WEB:L1]（题录+摘要，未读正文）；[WEB:L2][WEB:L3] 仅为候选/无关，未采用其内容。",
+    "usage": {
+      "completion_tokens": 661,
+      "prompt_tokens": 5177
+    },
+    "pages": [
+      {
+        "doc": "W9",
+        "page": 13,
+        "week": 9
+      },
+      {
+        "doc": "W9",
+        "page": 15,
+        "week": 9
+      },
+      {
+        "doc": "W9",
+        "page": 1,
+        "week": 9
+      },
+      {
+        "doc": "W9",
+        "page": 29,
+        "week": 9
+      },
+      {
+        "doc": "W10",
+        "page": 28,
+        "week": 10
+      },
+      {
+        "doc": "W9",
+        "page": 30,
+        "week": 9
+      },
+      {
+        "doc": "W9",
+        "page": 18,
+        "week": 9
+      }
+    ],
+    "version": "v2-live",
+    "literature": {
+      "triggered": true,
+      "reason": "明确要求查找原文献",
+      "query": "Cowan magical mystery four working memory capacity 2010",
+      "checkedAt": "2026-12-09T15:00:33.147Z",
+      "records": [
+        {
+          "title": "The Magical Mystery Four",
+          "authors": "Nelson Cowan",
+          "year": "2010",
+          "doi": "10.1177/0963721409359277",
+          "url": "https://doi.org/10.1177/0963721409359277",
+          "journal": "Current Directions in Psychological Science",
+          "provider": "Crossref",
+          "providers": [
+            "Crossref"
+          ],
+          "scope": "abstract",
+          "match": "matched",
+          "matchNote": "题录与所给线索相符；结论仍需核对正文",
+          "score": 28,
+          "id": "L1",
+          "abstractPreview": "Working memory storage capacity is important because cognitive tasks can be completed only with sufficient ability to hold information as it is processed. The ability to repeat information depends on task demands but can be distinguished from a more constant, underlying mechanism: a central memory store limited to 3 to"
+        },
+        {
+          "title": "To Remember and Forget: Individual Differences in Working Memory Span",
+          "authors": "Angela M. Aubuchon; Nelson Cowan",
+          "year": "2010",
+          "doi": "10.1037/e634242010-001",
+          "url": "https://doi.org/10.1037/e634242010-001",
+          "journal": "PsycEXTRA Dataset",
+          "provider": "Crossref",
+          "providers": [
+            "Crossref"
+          ],
+          "scope": "metadata",
+          "match": "candidate",
+          "matchNote": "仅为相关候选，尚未确认是所指文献",
+          "score": 17,
+          "id": "L2",
+          "abstractPreview": ""
+        },
+        {
+          "title": "The Magical Mystery Tour: Cable Telegraphy",
+          "authors": "Deep Kanta Lahiri Choudhury",
+          "year": "2010",
+          "doi": "10.1057/9780230289604_6",
+          "url": "https://doi.org/10.1057/9780230289604_6",
+          "journal": "Telegraphic Imperialism",
+          "provider": "Crossref",
+          "providers": [
+            "Crossref"
+          ],
+          "scope": "metadata",
+          "match": "candidate",
+          "matchNote": "仅为相关候选，尚未确认是所指文献",
+          "score": 12,
+          "id": "L3",
+          "abstractPreview": ""
+        }
+      ],
+      "errors": [
+        "Europe PMC：请求超时"
+      ],
+      "attempts": [
+        {
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works?query.bibliographic=Cowan+magical+mystery+four+working+memory+capacity+2010&rows=5&filter=from-pub-date%3A2010%2Cuntil-pub-date%3A2010",
+          "status": "ok",
+          "count": 5
+        },
+        {
+          "provider": "Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH_LAST_NAME%3A%22Cowan%22+AND+FIRST_PDATE%3A2010+AND+%28magical+mystery+four+working+memory+capacity%29&format=json&resultType=core&pageSize=5",
+          "status": "error"
+        }
+      ],
+      "status": "found",
+      "note": "已取得与线索相符的题录；请区分摘要与正文摘录。",
+      "modelRecordIds": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "modelScopes": {
+        "L1": "abstract",
+        "L2": "metadata",
+        "L3": "metadata"
+      }
+    }
+  }
+}
