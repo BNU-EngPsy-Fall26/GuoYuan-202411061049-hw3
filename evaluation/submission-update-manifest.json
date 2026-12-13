@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "changed_files": {
+    "README.md": "f18c29adb7b2956a72430708d0e13da72aa74a1f03cb8cf27d79f4b3daac9b1d",
+    "evaluation/iteration.md": "4cb5154f457a75eb24ff5868e5377223e8a06956cad0b75fbd401cbab7f8fc36",
+    "evaluation/usability-codebook.csv": "0ca7b21ddfc0036456f04998bcb16f10da460c3ab5e38e2f170c5968eb25c887",
+    "evaluation/usability-plan.md": "4d55924649578fe8d86985fc893b59fe4456c25d65d5ddd71b52cff17a495492",
+    "evaluation/usability-questionnaire.csv": "98148e58f4b71e96afdc6b7a3c40dd8d9919e2d99720bbb5656914873b822f21",
+    "evaluation/usability-results.md": "9b782bc72b751378b99066fd56619dc73648d0ee5c149f548cc4631f275608ec",
+    "evaluation/usability-scores.csv": "5c8e5783f9b2750b42c92bd30a52ddf22a0af312366e876dfab2caa4d45b48af",
+    "evaluation/usability-summary.json": "fd66e6df833614e9a53d1bd5333d37168e803c8adafb12ffb4e3920bc7176c79",
+    "提交前检查.md": "b89abcac20135914ac245ea162799453752d03927d2cd973d744f2c960cd8ef7",
+    "本次更新说明.md": "f43f5dda3c0c891eb9ff7475e9687c5bc2ed03a53cc8eeb9d6600a53823053a7"
+  },
+  "preserved_files": {
+    "eval_v1.csv": "6777d7cdb47d65646c4a44a922bfc89456dba0f1db93dea6836f9d1f830aa68d",
+    "eval_v2.csv": "03466ebd06194dfbca79b9bbf31344e5ea4c9dd06a7ed2fbc986197636ce836a",
+    "evaluation/usability-observations.csv": "22f41547b66c7d83f6f4b847807afcc224bd21b3ab7cb8de44190a3841b43489"
+  },
+  "source_xlsx_sha256": "115147d98858323365988213d103bd966b8cf34185c5e4feb9af1f34adaa7785",
+  "questionnaire_responses": 5,
+  "site_check": "2026-12-13首页可访问；沿用本次会话只读核对结果",
+  "github_push": false,
+  "course_label_upload": false
+}

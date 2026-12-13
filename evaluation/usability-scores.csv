@@ -1,0 +1,6 @@
+﻿participant,sus_contribution_q1,sus_contribution_q2,sus_contribution_q3,sus_contribution_q4,sus_contribution_q5,sus_contribution_q6,sus_contribution_q7,sus_contribution_q8,sus_contribution_q9,sus_contribution_q10,sus_contribution_sum,sus_score_0to100,trust_scored_q1,trust_scored_q2,trust_scored_q3,trust_scored_q4,trust_scored_q5,trust_scored_q6,trust_scored_q7,trust_scored_q8,trust_scored_q9,trust_scored_q10,trust_scored_q11,trust_scored_q12,trust_scored_sum,trust_mean_1to7,missing_scale_items
+P01,3,1,4,0,3,1,1,2,2,1,18,45.0,4,4,5,5,4,4,3,6,4,3,4,2,48,4.0,0
+P02,4,4,4,4,4,4,4,4,4,4,40,100.0,7,7,7,7,7,7,7,7,7,7,7,7,84,7.0,0
+P03,4,4,3,4,4,3,4,4,4,3,37,92.5,7,7,7,7,7,7,6,6,6,6,6,5,77,6.416666666666667,0
+P04,4,2,1,0,2,2,3,1,1,1,17,42.5,5,6,5,7,7,4,4,5,5,6,5,3,62,5.166666666666667,0
+P05,3,3,4,4,3,3,3,3,3,3,32,80.0,7,7,7,7,7,7,7,7,7,7,7,4,81,6.75,0
