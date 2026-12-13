@@ -8,7 +8,7 @@
 
 ## 1. 运行
 
-在线体验：[打开学习智能体](https://bnu-engpsy-fall26.github.io/GuoYuan-202411061049-hw3/)。
+在线体验：直接点击 [打开学习智能体](https://bnu-engpsy-fall26.github.io/GuoYuan-202411061049-hw3/)。或可点击'https://bnu-engpsy-fall26.github.io/GuoYuan-202411061049-hw3/' 后打开浏览。
 或保持整个 engpsy-agent 文件夹的结构，双击 [index.html](index.html)，使用 Chrome 或 Edge 即可。无需安装 Node、Python 或构建工具。知识卡、精读、课件原页和本地互动工具可离线使用；模型对话、外部课堂实验和论文网站需要联网。
 
 1. 选择“完全不会 / 上过课 / 考前复习”。
